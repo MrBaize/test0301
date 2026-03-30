@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Nuitka
+*.build/
+dist_nuitka/
+*.onefile-build/
+*.dist/
+
+# Logs
+*.log
+log/
+
+# Crash reports
+*.crash-report.xml
+nuitka-crash-report.xml
+nuitka_log.txt
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*_backup.py
+
+# 7z files (use .zip instead for GitHub)
+*.7z
